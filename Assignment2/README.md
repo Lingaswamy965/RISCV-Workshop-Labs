@@ -8,6 +8,7 @@ Design and simulate a personalized, two-stage arithmetic pipeline using TL-Veril
 
 | Parameter | Value |
 |---|---|
+| Name | R.Linga Swamy |
 | Full numerical student ID | 2550401 |
 | Selected five-digit ID | 50401 |
 | Last digit | 1 |
