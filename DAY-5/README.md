@@ -30,19 +30,19 @@ The base program initializes x10 and x14 to zero, sets x12 to 10, and uses x13 a
 
 ## Experiment index
 
-| No. | Experiment | Original source | Makerchip project |
+| No. | Experiment | Original source |
 | --- | --- | --- | --- |
-| 01 | [Valid Signal](#01-valid-signal) | [valid_signal.v](01_Valid_Signal/valid_signal.v) | Link not supplied |
-| 02 | [3-Cycle RISC-V Processor](#02-3-cycle-risc-v-processor) | [3_cycle_riscv.v](02_3_Cycle_RISCV/3_cycle_riscv.v) | Link not supplied |
-| 03 | [3-Cycle RISC-V — Register Bypass](#03-3-cycle-risc-v--register-bypass) | [3 cycle riscv.v](03_3_Cycle_RISCV_Continued/3%20cycle%20riscv.v) | Link not supplied |
-| 04 | [Branch Instructions and Control Hazards](#04-branch-instructions-and-control-hazards) | [branch.v](04_Branch/branch.v) | Link not supplied |
-| 05 | [Complete Instruction Decode](#05-complete-instruction-decode) | [complete_instruction_decode.v](05_Complete_Instruction_Decode/complete_instruction_decode.v) | [Open project](https://myth.makerchip.com/v244/ide/~0rkf0cM0/p-0pwcOz) |
-| 06 | [Complete ALU](#06-complete-alu) | [complete_ALU.v](06_Complete_ALU/complete_ALU.v) | [Open project](https://myth.makerchip.com/v244/ide/~0rkf0cM0/p-0oRcPr) |
-| 07 | [Load Data from Data Memory](#07-load-data-from-data-memory) | [Load_Data.v](07_Load_Data/Load_Data.v) | [Open project](https://myth.makerchip.com/v244/ide/~0rkf0cM0/p-096c2j) |
-| 08 | [Redirect Loads](#08-redirect-loads) | [redirect loads.v](08_Redirect_Loads/redirect%20loads.v) | [Open project](https://myth.makerchip.com/v244/ide/~0rkf0cM0/p-0mRcW4) |
-| 09 | [Load Data — Compact Implementation](#09-load-data--compact-implementation) | [load_data_compact.v](09_Load_Data_Compact/load_data_compact.v) | [Open project](https://myth.makerchip.com/v244/ide/~0rkf0cM0/p-0nQc3q) |
-| 10 | [Load and Store in the Test Program](#10-load-and-store-in-the-test-program) | [load_store_in_program.v](10_Load_Store_in_Program/load_store_in_program.v) | Link not supplied |
-| 11 | [Jump Instructions (JAL / JALR)](#11-jump-instructions-jal--jalr) | [Jumps.v](11_Jumps/Jumps.v) | [Open project](https://myth.makerchip.com/v244/ide/~0rkf0cM0/p-0kQc5x) |
+| 01 | [Valid Signal](#01-valid-signal) | [valid_signal.v](01_Valid_Signal/valid_signal.v) |
+| 02 | [3-Cycle RISC-V Processor](#02-3-cycle-risc-v-processor) | [3_cycle_riscv.v](02_3_Cycle_RISCV/3_cycle_riscv.v) |
+| 03 | [3-Cycle RISC-V — Register Bypass](#03-3-cycle-risc-v--register-bypass) | [3 cycle riscv.v](03_3_Cycle_RISCV_Continued/3%20cycle%20riscv.v) |
+| 04 | [Branch Instructions and Control Hazards](#04-branch-instructions-and-control-hazards) | [branch.v](04_Branch/branch.v) |
+| 05 | [Complete Instruction Decode](#05-complete-instruction-decode) | [complete_instruction_decode.v](05_Complete_Instruction_Decode/complete_instruction_decode.v) |
+| 06 | [Complete ALU](#06-complete-alu) | [complete_ALU.v](06_Complete_ALU/complete_ALU.v) |
+| 07 | [Load Data from Data Memory](#07-load-data-from-data-memory) | [Load_Data.v](07_Load_Data/Load_Data.v) |
+| 08 | [Redirect Loads](#08-redirect-loads) | [redirect loads.v](08_Redirect_Loads/redirect%20loads.v) |
+| 09 | [Load Data — Compact Implementation](#09-load-data--compact-implementation) | [load_data_compact.v](09_Load_Data_Compact/load_data_compact.v) |
+| 10 | [Load and Store in the Test Program](#10-load-and-store-in-the-test-program) | [load_store_in_program.v](10_Load_Store_in_Program/load_store_in_program.v) | 
+| 11 | [Jump Instructions (JAL / JALR)](#11-jump-instructions-jal--jalr) | [Jumps.v](11_Jumps/Jumps.v) |
 
 ## How to run the original designs
 
@@ -5531,22 +5531,6 @@ The saved program tests x15 = 45 after SW/LW at byte address 4. No active JAL te
 
 ---
 
-## Previous-day reference projects (DAY-4)
-
-Earlier user-supplied links for continuity, not substitutes for missing Day 5 project URLs.
-
-| Experiment | Makerchip project |
-| --- | --- |
-| ALU operations | [Open project](https://myth.makerchip.com/v244/ide/~0PNfrcn8/p-0VpcPm) |
-| Next PC | [Open project](https://myth.makerchip.com/v244/ide/~0PNfrcn8/p-0Ypc6o) |
-| Instruction fetch | [Open project](https://myth.makerchip.com/v244/ide/~0PNfrcn8/p-05ncWo) |
-| Decoder | [Open project](https://myth.makerchip.com/v244/ide/~0PNfrcn8/p-088cwk) |
-| Instruction immediate decode | [Open project](https://myth.makerchip.com/v244/ide/~0PNfrcn8/p-096cYj) |
-| Instruction decoder | [Open project](https://myth.makerchip.com/v244/ide/~0PNfrcn8/p-0gYcY1) |
-| Register file read | [Open project](https://myth.makerchip.com/v244/ide/~0PNfrcn8/p-0jQcyz) |
-| Register file write | [Open project](https://myth.makerchip.com/v244/ide/~0PNfrcn8/p-0lQczx) |
-| Branch and testbench | [Open project](https://myth.makerchip.com/v244/ide/~0PNfrcn8/p-0nQc6N) |
-| RISC-V instruction | [Open project](https://myth.makerchip.com/v244/ide/~0PNfrcn8/p-0qRc7x) |
 
 ## Conclusion
 
